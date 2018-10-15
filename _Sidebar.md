@@ -1,7 +1,7 @@
-Overview
-- Home
+#Overview
+- [[Home]]
 - Quick Start
 
-Backup
+#Backup
 
-Restore
+#Restore
