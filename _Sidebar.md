@@ -17,3 +17,7 @@
 - [[Restore Solodev CMS Enterprise Auto Scaling]]
 
 # [[Update]]
+- [[Update Solodev CMS Lite]]
+- [[Update Solodev CMS Pro]]
+- [[Update Solodev CMS Enterprise Opsworks]]
+- [[Update Solodev CMS Enterprise Auto Scaling]]
