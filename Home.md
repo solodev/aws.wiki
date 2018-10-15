@@ -2,4 +2,8 @@
 
 <b>Explore the outer limits of your digital universe with Solodev: the CMS for AWS.</b> Built from the ground up to integrate with the full stack of AWS cloud technologies, Solodev CMS (Content Management System) lets you build, launch, and manage amazing websites and engaging digital experiences – all with advanced, enterprise-level functionality and unparalleled levels of scalability, redundancy, and security. 
 
-Whether you’re a designer, developer, or marketer, Solodev gives you the best of all worlds. Take full command of your code or laser-focus on your content; the choice is yours. Create beautiful websites with total design freedom and responsive HTML. Develop powerful portals and data-driven applications with API integrations and custom PHP. Launch your most ambitious ideas with Solodev – available on-demand with an AWS Marketplace subscription.
+## About this Wiki
+The pages within this wiki cover instructions and documentation regarding the deployment and maintenance of Solodev within your individual AWS account. This documentation includes an overview of the available stacks, steps to backup/restore your stack, and other common maintenance tasks.
+
+## Product Documentation
+You may find additional documentation covering how to use Solodev and its functionality at the <a href="https://solodev.zendesk.com/hc/en-us">Help Desk</a>
