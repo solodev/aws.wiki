@@ -1,6 +1,8 @@
-# Overview
-- [[Home]]
-- [[Quick Start]]
+# [[Home]]
+- [[Overview]]
+
+# [[Installation]]
+- [[CloudFormation Stack Parameters]]
 
 # [[Backup]]
 - [[Backup Solodev CMS Lite]]
