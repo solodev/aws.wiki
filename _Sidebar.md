@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Quick Start]]
 
-# Backup
+# [[Backup]]
 - [[Backup Solodev CMS Lite]]
 - [[Backup Solodev CMS Pro]]
 - [[Backup Solodev CMS Enterprise Opsworks]]
