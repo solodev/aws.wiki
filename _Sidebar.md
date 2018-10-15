@@ -10,7 +10,7 @@
 - [[Backup Solodev CMS Enterprise Opsworks]]
 - [[Backup Solodev CMS Enterprise Auto Scaling]]
 
-# Restore
+# [[Restore]]
 - [[Restore Solodev CMS Lite]]
 - [[Restore Solodev CMS Pro]]
 - [[Restore Solodev CMS Enterprise Opsworks]]
