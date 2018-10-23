@@ -1,23 +1,26 @@
-# [[Home]]
-- [[Overview]]
+# <a href="#">Home</a>
+- <a href="#">Overview</a>
 
-# [[Installation]]
-- [[CloudFormation Stack Parameters]]
+# <a href="#">Installation</a>
+- <a href="#">Lite</a>
+- <a href="#">Pro</a>
+- <a href="#">Enterprise Opsworks</a>
+- <a href="#">Enterprise Auto Scaling</a>
 
-# [[Backup]]
-- [[Backup Solodev CMS Lite]]
-- [[Backup Solodev CMS Pro]]
-- [[Backup Solodev CMS Enterprise Opsworks]]
-- [[Backup Solodev CMS Enterprise Auto Scaling]]
+# <a href="#">Backup</a>
+- <a href="#">Lite</a>
+- <a href="#">Pro</a>
+- <a href="#">Enterprise Opsworks</a>
+- <a href="#">Enterprise Auto Scaling</a>
 
-# [[Restore]]
-- [[Restore Solodev CMS Lite]]
-- [[Restore Solodev CMS Pro]]
-- [[Restore Solodev CMS Enterprise Opsworks]]
-- [[Restore Solodev CMS Enterprise Auto Scaling]]
+# <a href="#">Restore</a>
+- <a href="#">Restore Solodev CMS Lite</a>
+- <a href="#">Restore Solodev CMS Pro</a>
+- <a href="#">Restore Solodev CMS Enterprise Opsworks</a>
+- <a href="#">Restore Solodev CMS Enterprise Auto Scaling</a>
 
-# [[Update]]
-- [[Update Solodev CMS Lite]]
-- [[Update Solodev CMS Pro]]
-- [[Update Solodev CMS Enterprise Opsworks]]
-- [[Update Solodev CMS Enterprise Auto Scaling]]
+# <a href="#">Update</a>
+- <a href="#">Update Solodev CMS Lite</a>
+- <a href="#">Update Solodev CMS Pro</a>
+- <a href="#">Update Solodev CMS Enterprise Opsworks</a>
+- <a href="#">Update Solodev CMS Enterprise Auto Scaling</a>
