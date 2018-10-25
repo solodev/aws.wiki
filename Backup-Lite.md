@@ -20,7 +20,7 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 
 <h2>Step 1 - Create a New IAM User</h2>
 <ol>
-	<li>Within AWS, navigate to the "Identity and Access Management (IAM)" dashboard</li>
+	<li>Within your AWS account, navigate to the "Identity and Access Management (IAM)" dashboard</li>
 	<li>Click on "Users"</li>
 	<li>Click on "Add user"</li>
 	<li>On the "Add user - 1" screen:</li>
@@ -48,3 +48,33 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 	<li>Click on the user account you just created</li>
 	<li>Copy/save the "User ARN" <strong>(This will be needed later)</strong></li>
 </ol>
+<h2>Step 2 - Create a New S3 Bucket</h2>
+<ol>
+	<li>Within your AWS account, navigate to the "Amazon S3" dashboard</li>
+	<li>Click on the "+ Create bucket" button</li>
+	<li>Give your button a DNS-compliant name (all lower case, dashes instead of spaces, etc.)</li>
+	<li>Select the region of your bucket</li>
+	<li>Click the "Next" button to continue</li>
+	<li>On the "Configure options" screen:</li>
+	<ol>
+		<li>Configure advanced options (although defaults are recommended)</li>
+		<li>Click "Next" to continue</li>
+	</ol>
+	<li>On the "Set permissions" screen:</li>
+	<ol>
+		<li>Configure advanced options (although defaults are recommended)</li>
+		<li>Click "Next" to continue</li>
+	</ol>
+	<li>Review your options and click on the "Create bucket" button to continue</li>
+	<li>You will return tot he "Amazon S3" dashboard; click on the bucket you just created</li>
+	<li>Under the "Permissions" tab, click on the "Bucket Policy" button</li>
+	<li>Copy and paste the following code into the Bucket policy editor</li>
+	``
+	Code
+	Test
+	123
+	``
+	<li>Test</li>
+	
+</ol>
+</h2>
