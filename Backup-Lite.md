@@ -48,6 +48,7 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 	<li>Click on the user account you just created</li>
 	<li>Copy/save the "User ARN" <strong>(This will be needed later)</strong></li>
 </ol>
+
 <h2>Step 2 - Create a New S3 Bucket</h2>
 <ol>
 	<li>Within your AWS account, navigate to the "Amazon S3" dashboard</li>
@@ -101,7 +102,42 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
     ]
 }
 </pre>
-	<li>Test</li>
-	
+	<ol>
+		<li>Replace all instances of "IAM-USER-ARN" with the User ARN collected in Step 1 - Create a New IAM User</li>
+		<li>Replace all instances of "BUCKET-NAME" with the bucket name you created in Step 2 - Create a New S3 Bucket</li>
+		<li>Once changed, your bucket policy code should look like:</li>
+<pre>
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "Backup Permssions",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": [
+                    "arn:aws:iam::893612263489:user/solodev-cms-lite-user"
+                ]
+            },
+            "Action": [
+                "s3:PutObject",
+                "s3:GetObject"
+            ],
+            "Resource": "arn:aws:s3:::solodev-cms-lite-bucket/*"
+        },
+        {
+            "Sid": "Backup Permssions 2",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": [
+                    "arn:aws:iam::893612263489:user/solodev-cms-lite-user"
+                ]
+            },
+            "Action": "s3:ListBucket",
+            "Resource": "arn:aws:s3:::solodev-cms-lite-bucket"
+        }
+    ]
+}
+</pre>		
+		<li>Click "Save" to set the new bucket policy</li>
+	</ol>	
 </ol>
-</h2>
