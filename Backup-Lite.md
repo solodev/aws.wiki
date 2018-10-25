@@ -1,5 +1,6 @@
-<h2>Prerequisites</h2>
+Backing up your Solodev CMS Lite involves creating an S3 bucket to store all necessary backup files, creating an IAM user for credentialed access, logging in via SSH to the EC2 server, modifying the backup scripts to use your unique credentials, and finally running the backup script itself. Before beginning this process, please take note of these prerequisites:
 
+<h2>Prerequisites</h2>
 <ul>
 	<li>S3 Bucket</li>
 	<ul>
