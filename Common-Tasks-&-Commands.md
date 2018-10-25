@@ -1,5 +1,5 @@
 <h2>SSH Into an EC2 Server</h2>
-You can SSH into any given EC2 server running Solodev through an SSH client (recommended: <a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html">Putty</a>). You will need the Key Pair used at the time of the server's installation in order to connect.
+<p>You can SSH into any given EC2 server running Solodev through an SSH client (recommended: <a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html">Putty</a>). You will need the Key Pair used at the time of the server's installation in order to connect.</p>
 
 <ol>
 	<li>Within your AWS account, navigate to the "EC2" dashboard</li>
