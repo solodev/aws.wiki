@@ -179,9 +179,25 @@ Esc
 <pre>
 :wq
 </pre>
-		<li>Leave the administrator role by typing the following:</li>
-<pre>
-exit
-</pre>
 	</ol>
+</ol>
+
+<h2>Step 4 - Take a Backup</h2>
+<ol>
+	<li>Within your AWS account, navigate to the "EC2" dashboard</li>
+	<li>Click on "Running Instances"</li>
+	<li>Find the EC2 instances running Solodev Lite and note its IP address</li>
+	<li>Using your SSH tool of choice (such as Putty), SSH into the server using the following credentials:</li>
+	<ol>
+		<li>Hostname: ec2-user@{{EC2 SERVER IP ADDRESS}}</li>
+		<li>Password: blank</li>
+		<li>SSH Authentication: PEM/PPK for the EC2 Key Pair specified during installation</li>
+	</ol>
+	<li>Once SSH in, assume admin rights by running "sudo bash"</li>
+	<li>Run the backup command by typing the following:</li>
+<pre>
+/root/backup.sh
+</pre>
+	<li>You will then see confirmation that a backup has occurred</li>
+	<li>You can double check that a backup has occurred by checking the S3 bucket you created in Step 2 - Create a New S3 Bucket</li>
 </ol>
