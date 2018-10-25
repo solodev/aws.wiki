@@ -16,7 +16,7 @@
 </ol>
 
 <h2>Editing Files on the Server with vi</h2>
-You may need to edit certain files on the server, particularly when it comes to initially configuring your server for backup and restore. This includes modifying included files so that they use your unique AWS account related details. You can do this through your shell client using Vi text editor. A simple tutorial can be found below. You can find additional informaiton through a number of external resources such as by <a href="http://heather.cs.ucdavis.edu/~matloff/UnixAndC/Editors/ViIntro.html">Norm Matloff</a> and <a href="https://ryanstutorials.net/linuxtutorial/vi.php">Ryan Chadwick</a>.
+<p>You may need to edit certain files on the server, particularly when it comes to initially configuring your server for backup and restore. This includes modifying included files so that they use your unique AWS account related details. You can do this through your shell client using Vi text editor. A simple tutorial can be found below. You can find additional informaiton through a number of external resources such as by <a href="http://heather.cs.ucdavis.edu/~matloff/UnixAndC/Editors/ViIntro.html">Norm Matloff</a> and <a href="https://ryanstutorials.net/linuxtutorial/vi.php">Ryan Chadwick</a>.</p>
 
 <ol>
 	<li>Enter the file by running the following command:</li>
