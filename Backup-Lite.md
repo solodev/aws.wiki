@@ -141,3 +141,47 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 		<li>Click "Save" to set the new bucket policy</li>
 	</ol>	
 </ol>
+
+<h2>Step 3 - Modify the Server's Backup Script</h2>
+<ol>
+	<li>Within your AWS account, navigate to the "EC2" dashboard</li>
+	<li>Click on "Running Instances"</li>
+	<li>Find the EC2 instances running Solodev Lite and note its IP address</li>
+	<li>Using your SSH tool of choice (such as Putty), SSH into the server using the following credentials:</li>
+	<ol>
+		<li>Hostname: ec2-user@{{EC2 SERVER IP ADDRESS}}</li>
+		<li>Password: blank</li>
+		<li>SSH Authentication: PEM/PPK for the EC2 Key Pair specified during installation</li>
+	</ol>
+	<li>Once SSH in, assume admin rights by running "sudo bash"</li>
+	<li>Edit the primary backup script located at "/etc/duply/backup/conf"</li>
+	<ol>
+		<li>Enter the file by running the following command:</li>
+<pre>
+vi /etc/duply/backup/conf
+</pre>
+		<li>Enter "insert" mode by running the following command</li>
+<pre>
+i
+</pre>
+		<li>The lines that need to be updated are located at the bottom of the file:</li>
+<pre>
+TARGET='s3+http://BACKUP-BUCKET/backups'
+export AWS_ACCESS_KEY_ID=IAM_ACCESS_KEY
+export AWS_SECRET_ACCESS_KEY=IAM_SECRET_KEY
+</pre>
+		<li>Chnage these values to include the bucket name, IAM Access Key, and IAM Secret key created in the above steps.</li>
+		<li>Once you've made your changes, exit insert mode by typing the following:</li>
+<pre>
+Esc
+</pre>
+		<li>Save your changes by typing the following and hitting enter:</li>
+<pre>
+:wq
+</pre>
+		<li>Leave the administrator role by typing the following:</li>
+<pre>
+exit
+</pre>
+	</ol>
+</ol>
