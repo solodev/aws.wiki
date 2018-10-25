@@ -1,6 +1,6 @@
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki">Home</a>
 - <a href="#">Overview</a>
-- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Helpful-Linux-Commands">Helpful Linux Commands</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a>
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Installation">Installation</a>
 - <a href="#">Lite</a>
