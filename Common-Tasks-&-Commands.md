@@ -28,11 +28,8 @@ vi FILENAME
 i
 </pre>
 	<li>Find the lines that you need to edit and make your changes in your prompt:</li>
-	<li>Once you've made your changes, exit insert mode by typing the following:</li>
-<pre>
-Esc
-</pre>
-	<li>Save your changes by typing the following and hitting enter:</li>
+	<li>Once you've made your changes, exit insert mode pressing the "Esc" key</li>
+	<li>Save your changes by typing the following and pressing enter:</li>
 <pre>
 :wq
 </pre>
