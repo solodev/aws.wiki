@@ -148,7 +148,7 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 <ol>
 	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
-	<li>Edit the primary backup script located at "/etc/duply/backup/conf" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client</li>
+	<li>Edit the primary backup script located at "/etc/duply/backup/conf" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
 		<li>The lines that need to be updated are located at the bottom of the file:</li>
 <pre>
 TARGET='s3+http://BACKUP-BUCKET/backups'
