@@ -18,15 +18,33 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 	</ul>
 </ul>
 
-<h2>Step 1 - Create New IAM User</h2>
+<h2>Step 1 - Create a New IAM User</h2>
 <ol>
 	<li>Within AWS, navigate to the "Identity and Access Management (IAM)" dashboard</li>
 	<li>Click on "Users"</li>
 	<li>Click on "Add user"</li>
-	<li>On the "Add user" screen</li>
+	<li>On the "Add user - 1" screen:</li>
 	<ol>
 		<li>Give your user a unique name</li>
 		<li>Select "Programmatic access" under Access Type</li>
 		<li>Click on the "Next: Permissions" button to continue</li>
 	</ol>
+	<li>On the "Add user - 2" screen:</li>
+	<ol>
+		<li>Leave all options set to their defaults under "Set permissions"</li>
+		<li>Leave all options set to their defaults under "Set permissions boundary"</li>
+		<li>Click on the "Next: Review" button to continue</li>
+	</ol>
+	<li>On the "Add user - 3" screen:</li>
+	<ol>
+		<li>Click on the "Create user" button to continue</li>
+	</ol>
+	<li>On the "Add user - 4" screen:</li>
+	<ol>
+		<li>Copy/save the "Access key ID" <strong>(This will be needed later)</strong></li>
+		<li>Copy/save the "Secret access key" <strong>(This will be needed later)</strong></li>
+		<li>Click "Close" to return the the Users screen</li>
+	</ol>
+	<li>Click on the user account you just created</li>
+	<li><li>Copy/save the "User ARN" <strong>(This will be needed later)</strong></li>
 </ol>
