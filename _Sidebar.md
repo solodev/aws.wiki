@@ -1,4 +1,4 @@
-# <a href="https://github.com/solodev/AWS-Launch-Pad/wiki">DevOps Documentation Home</a>
+# <a href="https://github.com/solodev/AWS-Launch-Pad/wiki">Home</a>
 - <a href="#">Overview</a>
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Installation">Installation</a>
