@@ -46,5 +46,5 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 		<li>Click "Close" to return the the Users screen</li>
 	</ol>
 	<li>Click on the user account you just created</li>
-	<li><li>Copy/save the "User ARN" <strong>(This will be needed later)</strong></li>
+	<li>Copy/save the "User ARN" <strong>(This will be needed later)</strong></li>
 </ol>
