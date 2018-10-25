@@ -1,6 +1,6 @@
 # Prerequisites
 * S3 Bucket
-** S3 Bucket Name
+* * S3 Bucket Name
 ** IAM User
 *** IAM User ARNdocke
 *** IAM User Access Key
