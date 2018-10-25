@@ -1,4 +1,11 @@
 # Prerequisites
+
+<ul>
+<li>S3 Bucket</li>
+<ul>
+  <li>S3 Bucket Name</li>
+</ul>
+</ul>
 * S3 Bucket
 * * S3 Bucket Name
 ** IAM User
