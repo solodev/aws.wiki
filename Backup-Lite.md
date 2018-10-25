@@ -70,7 +70,7 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 	<li>Review your options and click on the "Create bucket" button to continue</li>
 	<li>You will return tot he "Amazon S3" dashboard; click on the bucket you just created</li>
 	<li>Under the "Permissions" tab, click on the "Bucket Policy" button</li>
-	<li>Copy and paste the following code into the Bucket policy editor (the following code can also be found the EC2 server for the CMS at "/root/s3-backup-bucket.policy"</li>
+	<li>Copy and paste the following code into the Bucket policy editor (the following code can also be found the EC2 server for the CMS at "/root/s3-backup-bucket.policy")</li>
 <pre>
 {
     "Version": "2012-10-17",
@@ -155,7 +155,7 @@ TARGET='s3+http://BACKUP-BUCKET/backups'
 export AWS_ACCESS_KEY_ID=IAM_ACCESS_KEY
 export AWS_SECRET_ACCESS_KEY=IAM_SECRET_KEY
 </pre>
-		<li>Chnage these values to include the bucket name, IAM Access Key, and IAM Secret key created in Step 1 - Create a New IAM User and Step 2 - Create a New S3 Bucket.</li>
+		<li>Change these values to include the bucket name, IAM Access Key, and IAM Secret key created in Step 1 - Create a New IAM User and Step 2 - Create a New S3 Bucket.</li>
 		<li>Once you've made your changes, exit insert mode and save your changes</li>
 
 <h2>Step 4 - Take a Backup</h2>
