@@ -24,9 +24,9 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 	<li>Click on "Users"</li>
 	<li>Click on "Add user"</li>
 	<li>On the "Add user" screen</li>
-	<ul>
+	<ol>
 		<li>Give your user a unique name</li>
 		<li>Select "Programmatic access" under Access Type</li>
 		<li>Click on the "Next: Permissions" button to continue</li>
-	</ul>
+	</ol>
 </ol>
