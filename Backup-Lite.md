@@ -1,16 +1,18 @@
-# Prerequisites
+<h2>Prerequisites</h2>
 
 <ul>
-<li>S3 Bucket</li>
-<ul>
-  <li>S3 Bucket Name</li>
+	<li>S3 Bucket</li>
+	<ul>
+	  <li>S3 Bucket Name</li>
+	</ul>
+	<li>IAM User</h2>
+	<ul>
+		<li>IAM User ARN</li>
+		<li>IAM User Access Key</li>
+		<li>IAM User Secret Key</li>
+	</ul>
+	<li>EC2 Key Pair</li>
+	<ul>
+		<li>In order to SSH into the server</li>
+	</ul>
 </ul>
-</ul>
-* S3 Bucket
-* * S3 Bucket Name
-** IAM User
-*** IAM User ARNdocke
-*** IAM User Access Key
-*** IAM User Secret Key
-* EC2 Key Pair
-** In order to SSH into the server
