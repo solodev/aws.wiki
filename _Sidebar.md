@@ -1,5 +1,5 @@
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki">Home</a>
-- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki">Overview</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Getting-Started">Getting Started</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Glossary">Glossary</a>
 
@@ -8,7 +8,7 @@
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Pro">Pro</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Enterprise-Opsworks">Enterprise Opsworks</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Enterprise-Autoscaling">Enterprise Autoscaling</a>
-- <a href-"https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Parameters">Install Parameters</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Parameters">Install Parameters</a>
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Backup">Backup</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Backup-Lite">Lite</a>
