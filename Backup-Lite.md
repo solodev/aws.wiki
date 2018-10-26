@@ -149,6 +149,7 @@ Backing up your Solodev CMS Lite involves creating an S3 bucket to store all nec
 	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
 	<li>Edit the primary backup script located at "/etc/duply/backup/conf" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
+	<ol>
 		<li>The lines that need to be updated are located at the bottom of the file:</li>
 <pre>
 TARGET='s3+http://BACKUP-BUCKET/backups'
@@ -157,10 +158,12 @@ export AWS_SECRET_ACCESS_KEY=IAM_SECRET_KEY
 </pre>
 		<li>Change these values to include the bucket name, IAM Access Key, and IAM Secret key created in Step 1 - Create a New IAM User and Step 2 - Create a New S3 Bucket.</li>
 		<li>Once you've made your changes, exit insert mode and save your changes</li>
+	</ol>
+</ol>
 
 <h2>Step 4 - Take a Backup</h2>
 <ol>
-	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client
+	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client</li>
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
 	<li>Run the backup command by typing the following:</li>
 <pre>
