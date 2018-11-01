@@ -40,4 +40,6 @@ Configure the stack options. In most instances, the default options are recommen
 <strong>Review</strong><br/>
 With everything configured, review your details and options. Ensure that the "I acknowledge that AWS CloudFormation might create IAM resources with custom names" checkbox is selected and click on the "Create" button to launch your stack.
 
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/review-solodev-cms-pro.jpg" />
+
 ## Step 6: Monitor the Stack Creation Process
