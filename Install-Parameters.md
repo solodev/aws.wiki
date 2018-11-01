@@ -1,8 +1,8 @@
 ## Solodev CMS Professional Edition Install Parameters
 <table>
 	<tr>
-		<th width="300">Parameter</th>
-		<th width="598">Description</th>
+		<td width="33%">Parameter</th>
+		<td>Description</th>
 	</tr>
 	<tr>
 		<td>Stack name</td>
@@ -15,7 +15,7 @@
 		<td colspan="2"><strong>Network Setup</strong></td>
 	</tr>
 	<tr>
-		<td width="25%">VPCID</td>
+		<td width="33%">VPCID</td>
 		<td>Choose which VPC the application should be deployed to</td>
 	</tr>
 	<tr>
@@ -36,7 +36,7 @@
 	<tr>
 		<td colspan="2"><strong>CMS Settings</strong></td>
 	<tr>
-		<td width="25%">AdminUser</td>
+		<td width="33%">AdminUser</td>
 		<td>The solodev admin username</td>
 	</tr>
 	<tr>
@@ -58,7 +58,7 @@
 		<td colspan="2"><strong>Optional: Advanced</strong></td>
 	</tr>
 	<tr>
-		<td width="25%">RestoreBucketName</td>
+		<td width="33%">RestoreBucketName</td>
 		<td>Name of S3 bucket containing files for restore</td>
 	</tr>	
 	<tr>
