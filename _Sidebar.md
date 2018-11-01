@@ -10,6 +10,7 @@
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Enterprise-Opsworks">Enterprise Opsworks</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Enterprise-Autoscaling">Enterprise Autoscaling</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Parameters">Install Parameters</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Options">Install Options</a>
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Backup">Backup</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Backup-Lite">Lite</a>
