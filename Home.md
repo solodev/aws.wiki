@@ -7,20 +7,20 @@ The pages within this wiki cover instructions and documentation regarding the de
 
 <table>
 	<tr>
-		<td width="200" align="center">https://via.placeholder.com/150
-			<img src="https://placeholder.com/" />
+		<td width="200" align="center">
+			<img src="https://via.placeholder.com/150" />
 			Install
 		</td>
 		<td width="200" align="center">
-			<img src="https://placeholder.com/" />
+			<img src="https://via.placeholder.com/150" />
 			Backup
 		</td>
 		<td width="200" align="center">
-			<img src="https://placeholder.com/" />
+			<img src="https://via.placeholder.com/150" />
 			Restore
 		</td>
 		<td width="200" align="center">
-			<img src="https://placeholder.com/" />
+			<img src="https://via.placeholder.com/150" />
 			Update
 		</td>
 	</tr>
