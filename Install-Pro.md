@@ -23,13 +23,13 @@ Once you’ve configured your <a href="http://docs.aws.amazon.com/AmazonVPC/late
 Clicking on the "Launch Stack" button will redirect you to the the Create Stack wizard.<br/><br />
 
 <strong>Select Template</strong><br/>
-Text
+Select the template used to create the stack. The "solodev-pro-single.yaml" template should be preselected. Click "Next" to continue. 
 
 <strong>Specify Details</strong><br/>
-Text
+Configure your stack name (set to "solodev-cms" by default) and the various stack parameters. For a full description of these parameters, visit the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Parameters">Install Parameters</a> page.
 
 <strong>Options</strong><br/>
-Text
+Configure the stack options. In most instances, the default options are recommended and you can click "Next" to continue. For a full description of these options, visit the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Options">Install Options</a> page.
 
 <strong>Review</strong><br/>
-Text
+With everything configured, review your details and options. Ensure that the "I acknowledge that AWS CloudFormation might create IAM resources with custom names" checkbox is selected and click on the "Create" button to launch your stack.
