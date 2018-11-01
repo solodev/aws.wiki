@@ -42,4 +42,8 @@ With everything configured, review your details and options. Ensure that the "I 
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/review-solodev-cms-pro.jpg" />
 
-## Step 6: Monitor the Stack Creation Process
+## Step 6: Monitor the CloudFormation Stack Creation Process
+
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/monitor-solodev-cms-pro.jpg" />
+
+## Step 7: View CloudFormation Stack Output
