@@ -9,25 +9,25 @@ The pages within this wiki cover instructions and documentation regarding the de
 	<tr>
 		<td width="200" align="center">
 			<a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install">
-				<img src="https://via.placeholder.com/150" />
+				<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/install.jpg" />
 				Install
 			</a>
 		</td>
 		<td width="200" align="center">
 			<a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Backup">
-				<img src="https://via.placeholder.com/150" />
+				<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/backup.jpg" />
 				Backup
 			</a>
 		</td>
 		<td width="200" align="center">
 			<a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Restore">
-				<img src="https://via.placeholder.com/150" />
+				<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/restore.jpg" />
 				Restore
 			</a>
 		</td>
 		<td width="200" align="center">
 			<a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Update">
-				<img src="https://via.placeholder.com/150" />
+				<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/update.jpg" />
 				Update
 			</a>
 		</td>
