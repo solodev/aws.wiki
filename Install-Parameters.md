@@ -9,15 +9,15 @@
 		<td> The name of your stack (set to "solodev-cms" by default)</td>
 	</tr>
 	<tr>
-		<td colspan="2"><strong>--- Network Configuration ---</strong></td>
+		<td colspan="2"><strong>Network Setup</strong></td>
 	</tr>
 	<tr>
-		<td>Which VPC should this be deployed to?</td>
-		<td>Select which VPC the application should be deployed to</td>
+		<td>VPCID</td>
+		<td>Choose which VPC the application should be deployed to</td>
 	</tr>
 	<tr>
 		<td>Subnets</td>
-		<td>Select at least two public subnets for this application</td>
+		<td>Choose at least two public subnets for this application</td>
 	</tr>
 	<tr>
 		<td>(Optional) FQDN</td>
@@ -28,41 +28,49 @@
 		<td>SSL cert for HTTPS listener that matches the FQDN above</td>
 	</tr>
 	<tr>
-		<td colspan="2"><strong>--- Server Configuration ---</strong></td>
-	</tr>
-	<tr>
 		<td>InstanceType</td>
-		<td>EC2 instance type</td>
+		<td>The EC2 instance type you wish to launch</td>
 	</tr>
 	<tr>
-		<td>KeyName </td>
+		<td>KeyName</td>
 		<td>Name of an existing EC2 KeyPair to enable SSH access to the instances</td>
 	</tr>
 	<tr>
-		<td colspan="2"><strong>--- Solodev Configuration ---</strong></td>
+		<td colspan="2">CMS Settings</td>
 	</tr>
 	<tr>
 		<td>AdminUser</td>
-		<td>Admin user name in order to log in to the CMS after installation</td>
+		<td>The solodev admin username</td>
 	</tr>
 	<tr>
 		<td>AdminPassword</td>
-		<td>Admin account password in order to log in to the CMS after installation</td>
+		<td>The solodev admin password</td>
 	</tr>
 	<tr>
 		<td>DatabasePassword</td>
-		<td>The database root account password</td>
+		<td>The database root password</td>
 	</tr>
 	<tr>
-		<td>DevOpsFlavor</td>
-		<td>Which DevOps tools would you like to use to manage auto scaling (set to "Opsworks" by default)</td>
+		<td>StorageEncrypted</td>
+		<td>Enable encryption for both Database (RDS) and Filesystem (EFS). True or False.</td>
+	</tr>
+		<tr>
+		<td colspan="2">Optional: Advanced</td>
 	</tr>
 	<tr>
 		<td>RestoreBucketName</td>
-		<td>Name of the S3 bucket containing files for restore</td>
+		<td>Name of S3 bucket containing files for restore</td>
+	</tr>	
+	<tr>
+		<td>SolodevSubscription</td>
+		<td>Select source of Solodev subscription</td>
 	</tr>
 	<tr>
 		<td>AMI</td>
-		<td>Build AMI - Please leave this blank unless told otherwise</td>
+		<td>Experimental: Build AMI (Please leave this blank unless told otherwise)</td>
+	</tr>
+	<tr>
+		<td>DeletionPolicy</td>
+		<td>Experimental: Deletion Policy (Retain, Delete, Snapshot)</td>
 	</tr>
 </table>
