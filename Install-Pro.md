@@ -18,3 +18,18 @@ Please note that both a <a href="http://docs.aws.amazon.com/AmazonVPC/latest/Use
 
 ## Step 4: Launch your CloudFormation Stack
 Once you’ve configured your <a href="http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Introduction.html">VPC</a> and <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html">EC2 Key Pair</a>, you can launch your CloudFormation stack. Select the AWS region of your choice on the <a href="https://github.com/solodev/AWS-Launch-Pad/blob/master/pages/solodev-cms-pro.md">Solodev CMS - Professional Edition product page</a>.<br/><br/>
+
+## Step 5: Fill Out the CloudFormation Stack Wizard
+Clicking on the "Launch Stack" button will redirect you to the the Create Stack wizard.<br/><br />
+
+<strong>Select Template</strong><br/>
+Text
+
+<strong>Specify Details</strong><br/>
+Text
+
+<strong>Options</strong><br/>
+Text
+
+<strong>Review</strong><br/>
+Text
