@@ -45,7 +45,7 @@
 		<td colspan="2"></td>
 	</tr>
 	<tr>
-		<td colspan="2">CMS Settings</td>
+		<td colspan="2"><strong>CMS Settings</strong></td>
 	</tr>
 	<tr>
 		<td colspan="2"></td>
@@ -71,7 +71,7 @@
 		<td colspan="2"></td>
 	</tr>
 	<tr>
-		<td colspan="2">Optional: Advanced</td>
+		<td colspan="2"><strong>Optional: Advanced</strong></td>
 	</tr>
 	<tr>
 		<td colspan="2"></td>
