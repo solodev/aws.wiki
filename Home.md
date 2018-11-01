@@ -6,8 +6,8 @@
 The pages within this wiki cover instructions and documentation regarding the deployment and maintenance of Solodev within your individual AWS account. This documentation includes an overview of the available stacks, steps to backup/restore your stack, and other common maintenance tasks.
 
 <table>
-	<tr style="text-align: center;">
-		<td width="200">Install</td>
+	<tr>
+		<td width="200" align="center">Install</td>
 		<td width="200">Backup</td>
 		<td width="200">Restore</td>
 		<td width="200">Update</td>
