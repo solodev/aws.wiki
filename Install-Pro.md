@@ -54,7 +54,7 @@ Upon launching your CloudFormation stack, you will be able to monitor the instal
 
 ## Step 7: View CloudFormation Stack Outputs
 
-If your stack successfully builds, you will see the green "CREATE_COMPLETE" message. Click on the primary stack and view the "Outputs" tab. You will find the IP address associated with the Solodev backend.
+If your stack builds successfully, you will see the green "CREATE_COMPLETE" message. Click on the primary stack and view the "Outputs" tab. You will find the IP address associated with the Solodev backend.
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/outputs-solodev-cms-pro.jpg" />
 
