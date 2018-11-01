@@ -46,4 +46,10 @@ With everything configured, review your details and options. Ensure that the "I 
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/monitor-solodev-cms-pro.jpg" />
 
-## Step 7: View CloudFormation Stack Output
+## Step 7: View CloudFormation Stack Outputs
+
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/outputs-solodev-cms-pro.jpg" />
+
+## Step 7: Login to Solodev
+
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/login-solodev-cms-pro.jpg" />
