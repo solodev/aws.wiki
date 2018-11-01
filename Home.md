@@ -8,9 +8,9 @@ The pages within this wiki cover instructions and documentation regarding the de
 <table>
 	<tr>
 		<td width="200" align="center">Install</td>
-		<td width="200">Backup</td>
-		<td width="200">Restore</td>
-		<td width="200">Update</td>
+		<td width="200" align="center">Backup</td>
+		<td width="200" align="center">Restore</td>
+		<td width="200" align="center">Update</td>
 	</tr>
 </table>
 
