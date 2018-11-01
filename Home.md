@@ -7,10 +7,10 @@ The pages within this wiki cover instructions and documentation regarding the de
 
 <table>
 	<tr>
-		<td>Install</td>
-		<td>Backup</td>
-		<td>Restore</td>
-		<td>Update</td>
+		<td width="200">Install</td>
+		<td width="200">Backup</td>
+		<td width="200">Restore</td>
+		<td width="200">Update</td>
 	</tr>
 </table>
 
