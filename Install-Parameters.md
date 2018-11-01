@@ -15,7 +15,7 @@
 		<td colspan="2"><strong>Network Setup</strong></td>
 	</tr>
 	<tr>
-		<td>VPCID</td>
+		<td width="25%">VPCID</td>
 		<td>Choose which VPC the application should be deployed to</td>
 	</tr>
 	<tr>
@@ -36,7 +36,7 @@
 	<tr>
 		<td colspan="2"><strong>CMS Settings</strong></td>
 	<tr>
-		<td>AdminUser</td>
+		<td width="25%">AdminUser</td>
 		<td>The solodev admin username</td>
 	</tr>
 	<tr>
@@ -51,7 +51,6 @@
 		<td>StorageEncrypted</td>
 		<td>Enable encryption for both Database (RDS) and Filesystem (EFS). True or False.</td>
 	</tr>
-	<tr>
 </table>
 
 <table>
@@ -59,7 +58,7 @@
 		<td colspan="2"><strong>Optional: Advanced</strong></td>
 	</tr>
 	<tr>
-		<td>RestoreBucketName</td>
+		<td width="25%">RestoreBucketName</td>
 		<td>Name of S3 bucket containing files for restore</td>
 	</tr>	
 	<tr>
