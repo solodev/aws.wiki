@@ -8,20 +8,28 @@ The pages within this wiki cover instructions and documentation regarding the de
 <table>
 	<tr>
 		<td width="200" align="center">
-			<img src="https://via.placeholder.com/150" />
-			Install
+			<a href="#">
+				<img src="https://via.placeholder.com/150" />
+				Install
+			</a>
 		</td>
 		<td width="200" align="center">
-			<img src="https://via.placeholder.com/150" />
-			Backup
+			<a href="#">
+				<img src="https://via.placeholder.com/150" />
+				Backup
+			</a>
 		</td>
 		<td width="200" align="center">
-			<img src="https://via.placeholder.com/150" />
-			Restore
+			<a href="#">
+				<img src="https://via.placeholder.com/150" />
+				Restore
+			</a>
 		</td>
 		<td width="200" align="center">
-			<img src="https://via.placeholder.com/150" />
-			Update
+			<a href="#">
+				<img src="https://via.placeholder.com/150" />
+				Update
+			</a>
 		</td>
 	</tr>
 </table>
