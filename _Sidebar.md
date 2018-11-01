@@ -1,6 +1,7 @@
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki">Home</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Getting-Started">Getting Started</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Issues">Common Issues</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Glossary">Glossary</a>
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install">Install</a>
