@@ -9,7 +9,13 @@
 		<td> The name of your stack (set to "solodev-cms" by default)</td>
 	</tr>
 	<tr>
+		<td colspan="2"></td>
+	</tr>
+	<tr>
 		<td colspan="2"><strong>Network Setup</strong></td>
+	</tr>
+	<tr>
+		<td colspan="2"></td>
 	</tr>
 	<tr>
 		<td>VPCID</td>
@@ -36,7 +42,13 @@
 		<td>Name of an existing EC2 KeyPair to enable SSH access to the instances</td>
 	</tr>
 	<tr>
+		<td colspan="2"></td>
+	</tr>
+	<tr>
 		<td colspan="2">CMS Settings</td>
+	</tr>
+	<tr>
+		<td colspan="2"></td>
 	</tr>
 	<tr>
 		<td>AdminUser</td>
@@ -54,8 +66,15 @@
 		<td>StorageEncrypted</td>
 		<td>Enable encryption for both Database (RDS) and Filesystem (EFS). True or False.</td>
 	</tr>
-		<tr>
+	<tr>
+	<tr>
+		<td colspan="2"></td>
+	</tr>
+	<tr>
 		<td colspan="2">Optional: Advanced</td>
+	</tr>
+	<tr>
+		<td colspan="2"></td>
 	</tr>
 	<tr>
 		<td>RestoreBucketName</td>
