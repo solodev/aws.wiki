@@ -1,8 +1,8 @@
 ## Solodev CMS Professional Edition Install Parameters
 <table>
 	<tr>
-		<td width="33%">Parameter</th>
-		<td width="600px">Description</th>
+		<td width="33%"><strong>Parameter</strong></th>
+		<td width="600px"><strong>Description</strong></th>
 	</tr>
 	<tr>
 		<td>Stack name</td>
