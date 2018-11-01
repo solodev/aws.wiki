@@ -2,7 +2,7 @@
 <table>
 	<tr>
 		<td width="33%">Parameter</th>
-		<td width="67%">Description</th>
+		<td width="600px">Description</th>
 	</tr>
 	<tr>
 		<td>Stack name</td>
