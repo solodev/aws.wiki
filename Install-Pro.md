@@ -11,15 +11,19 @@ Solodev is a professionally managed, enterprise-class Content Management System 
 <strong>Already have a Solodev license? Call <a href="tel:1.800.859.7656">1-800-859-7656</a> and we’ll activate your subscription for you.</strong>
 
 ## Step 2: Return to the Solodev CMS Pro Product Page
+
 Once you complete your subscription in the AWS Marketplace, simply return to the <a href="https://github.com/solodev/AWS-Launch-Pad/blob/master/pages/solodev-cms-pro.md">Solodev CMS - Professional Edition product page</a>.<br/><br />
 
 ## Step 3: Configure Your VPC and EC2 Key Pair
+
 Please note that both a <a href="http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Introduction.html">VPC</a> and <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html">EC2 Key Pair</a> must be configured within the region you intend to launch your stack. If the following items are already created, you can skip directly to launch.<br/><br />
 
 ## Step 4: Launch your CloudFormation Stack
+
 Once you’ve configured your <a href="http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Introduction.html">VPC</a> and <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html">EC2 Key Pair</a>, you can launch your CloudFormation stack. Select the AWS region of your choice on the <a href="https://github.com/solodev/AWS-Launch-Pad/blob/master/pages/solodev-cms-pro.md">Solodev CMS - Professional Edition product page</a>.<br/><br/>
 
 ## Step 5: Fill Out the CloudFormation Stack Wizard
+
 Clicking on the "Launch Stack" button will redirect you to the the Create Stack wizard.
 
 <strong>Select Template</strong><br/>
@@ -44,12 +48,18 @@ With everything configured, review your details and options. Ensure that the "I 
 
 ## Step 6: Monitor the CloudFormation Stack Creation Process
 
+Upon launching your CloudFormation stack, you will be able to monitor the installation logs under the "Events" tab. The CloudFormation template will launch several stacks related to your Solodev instance including EFS, EDS, and EC2. If you enconter any failures during this time, please visit the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Issues">Common Issues</a> page to begin troubleshooting.
+
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/monitor-solodev-cms-pro.jpg" />
 
 ## Step 7: View CloudFormation Stack Outputs
 
+If your stack successfully builds, you will see the green "CREATE_COMPLETE" message. Click on the primary stack and view the "Outputs" tab. You will find the IP address associated with the Solodev backend.
+
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/outputs-solodev-cms-pro.jpg" />
 
 ## Step 7: Login to Solodev
+
+Visit the IP address acquired in Step 7. Login to CMS using the username "Soldev" and the password you configured in Step 5.
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/login-solodev-cms-pro.jpg" />
