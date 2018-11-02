@@ -13,10 +13,9 @@ Restoring up your Solodev CMS Pro involves logging in via SSH to the EC2 server 
 <ol>
 	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client</li>
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
-	<li>Run the backup command by typing the following:</li>
+	<li>Run the restore command by typing the following:</li>
 <pre>
-/root/backup.sh
+/root/restore.sh
 </pre>
-	<li>You will then see confirmation that a backup has occurred</li>
-	<li>You can double check that a backup has occurred by checking the S3 bucket that was created at the time of software installation.</li>
+	<li>Your restore files should now be mounted in your environment</li>
 </ol>
