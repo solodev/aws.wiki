@@ -14,8 +14,6 @@ For more granular troubleshooting, when launching a stack you can disable rollba
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-disabling-rollback.jpg" />
 
-# Common Encountered Issues
-
 ## Viewing Failure Logs via OpsWorks
 
 If Rollbacks are disabled, you can navigate to OpsWorks in AWS and see the failed stack. From there you can view the "failure log" to see specifically where the stack creation process fails.
@@ -24,7 +22,12 @@ If Rollbacks are disabled, you can navigate to OpsWorks in AWS and see the faile
 
 ***
 
+# Common Encountered Issues
+
+The following is a compilation of common issues encountered throughout the stack creation process.
+
 ## Instance Type is Not Supported in Availability Zone
+
 The following message occurs when a specific instance type is not available in a given availability zone. To correct, re-launch the stack and select subnets that do not correspond to the unavailable zone.
 <pre>
 Your requested instance type (m3.medium) is not supported in your requested Availability Zone (us-east-1c).
