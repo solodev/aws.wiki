@@ -12,6 +12,8 @@ If monitoring your stack creation through CloudFormation, you should be able to 
 
 For more granular troubleshooting, when launching a stack you can disable rollbacks. For Pro & Enterprise versions, you will then be able to see specific issues in AWS OpsWorks.
 
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-disabling-rollback.jpg" />
+
 ## Viewing Failure Logs via OpsWorks
 
 If Rollbacks are disabled, you can navigate to OpsWorks in AWS and see the failed stack. From there you can view the "failure log" to see specifically where the stack creation process fails.
