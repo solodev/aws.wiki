@@ -14,6 +14,8 @@ For more granular troubleshooting, when launching a stack you can disable rollba
 
 ## Viewing Failure Logs via OpsWorks
 
+If Rollbacks are disabled, you can navigate to OpsWorks in AWS and see the failed stack. From there you can view the "failure log" to see specifically where the stack creation process fails.
+
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-opsworks-logs.jpg" />
 
 ***
