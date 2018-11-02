@@ -17,7 +17,7 @@ Restoring up your Solodev CMS Pro involves logging in via SSH to the EC2 server 
 <pre>
 /root/restore.sh
 </pre>
-	<li>This will Your restore the latest set of backup files within the designated S3 bucket.</li>
+	<li>This will restore the latest set of backup files within the designated S3 bucket.</li>
 </ol>
 
 <h2>(Optional) Modify Restore Script Prior to Running</h2>
@@ -25,5 +25,5 @@ You may need to modify the script to restore from a different S3 bucket. This is
 <ol>
 	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
-	<li><li>Edit the primary restore script located at "/root/restore.sh" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
+	<li>Edit the primary restore script located at "/root/restore.sh" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
 </ol>
