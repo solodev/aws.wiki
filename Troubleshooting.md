@@ -1,5 +1,3 @@
-# Troubleshooting Overview
-
 You may experience issues when launching Solodev within your AWS account. This can understandably be frustrating and the result of a number of issues ranging from user permission errors within a given AWS account or unavailable AWS services. If multiple stack attempts fail, please use these instructions to further troubleshoot and provide the Solodev team with as much insight into your issues as possible.
 
 ## CloudFormation Errors
