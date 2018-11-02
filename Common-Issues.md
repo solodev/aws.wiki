@@ -6,7 +6,7 @@ You may experiencing issues when launching Solodev within your AWS account. This
 
 If monitoring your stack creation through CloudFormation, you should be able to at what specific step the stack fails (EFS, RDS, EC2, etc). Make note of these types of errors for further troubleshooting.
 
-<img width="75" src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-cloudformation-errors.jpg" />
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-cloudformation-errors.jpg" />
 
 ## Disabling Rollbacks
 
@@ -14,7 +14,7 @@ For more granular troubleshooting, when launching a stack you can disable rollba
 
 ## Viewing Failure Logs via OpsWorks
 
-<img width="75" src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-opsworks-logs.jpg" />
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-opsworks-logs.jpg" />
 
 ***
 
