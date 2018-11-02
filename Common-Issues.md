@@ -1,5 +1,3 @@
-# Common Encountered Issues
-
 The following is a compilation of common issues encountered throughout the stack creation process.
 
 ## Instance Type is Not Supported in Availability Zone
