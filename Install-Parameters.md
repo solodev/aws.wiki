@@ -66,8 +66,8 @@
 		<td>Select source of Solodev subscription</td>
 	</tr>
 	<tr>
-		<td>AMI</td>
-		<td>Experimental: Build AMI (Please leave this blank unless told otherwise)</td>
+		<td>CookbookURL</td>
+		<td>https://s3.amazonaws.com/solodev-aws-ha/cookbooks.tar.gz | Download and host on your own S3 bucket or copy this URL.</td>
 	</tr>
 	<tr>
 		<td>DeletionPolicy</td>
