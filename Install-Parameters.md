@@ -54,6 +54,8 @@
 	</tr>
 </table>
 
+***
+
 ## Solodev CMS Professional Edition Install Parameters
 <table>
 	<tr>
@@ -130,6 +132,8 @@
 		<td>Experimental: Deletion Policy (Retain, Delete, Snapshot)</td>
 	</tr>
 </table>
+
+***
 
 ## Solodev CMS Enterprise OpsWorks Edition Install Parameters
 <table>
@@ -225,3 +229,4 @@
 		<td>Experimental: Deletion Policy (Retain, Delete, Snapshot)</td>
 	</tr>
 </table>
+***
