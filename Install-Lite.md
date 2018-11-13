@@ -32,6 +32,7 @@ Select the template used to create the stack. The "solodev-lite-single.yaml" tem
 <strong>Specify Details</strong><br/>
 Configure your stack name (set to "solodev-cms-lite" by default) and the various stack parameters. For a full description of these parameters, visit the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Parameters">Install Parameters</a> page.
 
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/parameters-solodev-cms-pro.jpg" />
 
 <strong>Options</strong><br/>
 Configure the stack options. In most instances, the default options are recommended and you can click "Next" to continue. For a full description of these options, visit the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Install-Options">Install Options</a> page.
