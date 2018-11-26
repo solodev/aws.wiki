@@ -42,9 +42,15 @@ With everything configured, review your details and options. Ensure that the "I 
 
 ## Step 6: Monitor the CloudFormation Stack Creation Process
 
-Upon launching your CloudFormation stack, you will be able to monitor the installation logs under the "Events" tab. The CloudFormation template will launch several stacks related to your Solodev instance including EFS, EDS, and EC2. If you encounter any failures during this time, please visit the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Issues">Common Issues</a> page to begin troubleshooting.
+Upon launching your CloudFormation stack, you will be able to monitor the installation logs under the "Events" tab. The CloudFormation template will launch several items including an S3 Bucket, an IAM role, and an EC2 Instance.
+
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/monitor-solodev-cms-lite.jpg" />
 
 ## Step 7: View CloudFormation Stack Outputs
+
+If your stack builds successfully, you will see the green "CREATE_COMPLETE" message. Click on the primary stack and view the "Outputs" tab. You will find the IP address associated with the Solodev backend.
+
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/outputs-solodev-cms-lite.jpg" />
 
 ## Step 7: Login to Solodev
 
