@@ -52,8 +52,8 @@ If your stack builds successfully, you will see the green "CREATE_COMPLETE" mess
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/outputs-solodev-cms-lite.jpg" />
 
-## Step 7: Login to Solodev
+## Step 8: Login to Solodev
 
-Visit the IP address acquired in Step 7. Login to CMS using the username "Solodev". The password will be the "Instance ID" that corresponds to the recently launched EC2 Server.
+Visit the IP address acquired in Step 7. Login to the CMS using the username "Solodev". The password will be the "Instance ID" that corresponds to the recently launched EC2 Server.
 
-<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/login-solodev-cms-pro.jpg" />
+<img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/install/instance-id-solodev-cms-lite.jpg" />
