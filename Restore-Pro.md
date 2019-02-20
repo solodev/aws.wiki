@@ -25,5 +25,5 @@ You may need to modify the script to restore from a different S3 bucket. This is
 <ol>
 	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the control server through an SSH client
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
-	<li>If restoring from a different S3 bucket, edit the primary restore script located at "/root/restore.sh" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
+	<li>Edit the primary restore script located at "/root/restore.sh" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
 </ol>
