@@ -1,4 +1,4 @@
-Backing up your Solodev CMS Enterprise Opsworks involves logging in via SSH to the EC2 server and running the backup script itself. The backup saves an image to a designated S3 bucket that is created upon software installation, using IAM user credentials also created at the time of installation. Before beginning this process, please take note of these prerequisites:
+Backing up your Solodev CMS Enterprise Opsworks involves logging in via SSH to the EC2 control server and running the backup script itself. The backup saves an image to a designated S3 bucket that is created upon software installation, using IAM user credentials also created at the time of installation. Before beginning this process, please take note of these prerequisites:
 
 <h2>Prerequisites</h2>
 <ul>
@@ -11,7 +11,7 @@ Backing up your Solodev CMS Enterprise Opsworks involves logging in via SSH to t
 
 <h2>Step 1 - Take a Backup</h2>
 <ol>
-	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the <strong>Control</strong> server through an SSH client</li>
+	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the <strong>control</strong> server through an SSH client</li>
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
 	<li>Run the backup command by typing the following:</li>
 <pre>
