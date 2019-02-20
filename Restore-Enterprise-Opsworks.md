@@ -1,4 +1,4 @@
-Restoring up your Solodev CMS Enterprise Opsworks involves logging in via SSH to the EC2 control server and running the restore script itself. The restore pulls an image from a designated S3 bucket that is created upon software installation, using IAM user credentials also created at the time of installation. Before beginning this process, please take note of these prerequisites:
+Restoring up your Solodev CMS Enterprise Opsworks involves logging in via SSH to the EC2 <strong>control</strong> server and running the restore script itself. The restore pulls an image from a designated S3 bucket that is created upon software installation, using IAM user credentials also created at the time of installation. Before beginning this process, please take note of these prerequisites:
 
 <h2>Prerequisites</h2>
 <ul>
