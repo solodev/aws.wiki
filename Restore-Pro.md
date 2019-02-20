@@ -23,7 +23,7 @@ Restoring up your Solodev CMS Pro involves logging in via SSH to the EC2 server 
 <h2>(Optional) Modify Restore Script Prior to Running</h2>
 You may need to modify the script to restore from a different S3 bucket. This is particularly the case when launching new stacks and you want to mount your existing client files into the new environment.
 <ol>
-	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the server through an SSH client
+	<li>Refer to the "SSH Into an EC2 Server" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on connecting to the control server through an SSH client
 	<li>Once connected, assume admin rights by running "sudo bash"</li>
-	<li>Edit the primary restore script located at "/root/restore.sh" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
+	<li>If restoring from a different S3 bucket, edit the primary restore script located at "/root/restore.sh" (refer to the "Editing Files on the Server with Vi" on the <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands">Common Tasks & Commands</a> page for instructions on how to edit with a SSH client)</li>
 </ol>
