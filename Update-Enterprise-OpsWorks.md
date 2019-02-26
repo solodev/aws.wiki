@@ -1,11 +1,11 @@
-Updating up your Solodev CMS Enterprise OpsWorks involves logging into the AWS account associated with your instance, navigating to OpsWorks, potentially updating the Chef cookbooks associated with the stack, changing the "CMSVersion" parameter to the updated version, and then finally redeploy the Solove app. 
+Updating up your Solodev CMS Enterprise OpsWorks involves logging into the AWS account associated with your instance, navigating to OpsWorks, updating the Chef cookbooks associated with the stack, changing the "CMSVersion" parameter to the updated version, and then finally redeploy the Solove app. 
 
 <h2>Step 1 - Navigate to OpsWorks within AWS and select your Solodev stack</h2>
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/update-pro-stack.jpg" /> 
 
 <h2>Step 2 - Update Chef cookbooks associated with the stack</h2>
-<em>Note: Solodev will indicate whether the Chef cookbooks need to be updated with your notice of a pending update</em>
+
 <ol>
 	<li>From your stack dashboard, click on the "Run Command" button</li>
 	<li>Ensure "Update Custom Cookbooks" is selected as the command</li>
