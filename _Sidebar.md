@@ -33,4 +33,4 @@
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Tutorials">Tutorials</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Configuring-SSL-Enterprise">Configuring SSL</a>
-- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Requesting-Certificate">Requesting a Certificate</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Requesting-a-certificate">Requesting a certificate</a>
