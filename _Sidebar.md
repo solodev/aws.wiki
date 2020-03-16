@@ -32,5 +32,5 @@
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Update-Enterprise-for-Docker">Enterprise for Docker</a>
 
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Tutorials">Tutorials</a>
-- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Configuring-SSL-Enterprise">Configuring SSL</a>
+- <a href="https://github.com/solodev/aws/wiki/Configuring-SSL-for-Solodev-Enterprise">Configuring SSL</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Requesting-a-certificate">Requesting a certificate</a>
