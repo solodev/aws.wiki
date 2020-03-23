@@ -34,3 +34,4 @@
 # <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Tutorials">Tutorials</a>
 - <a href="https://github.com/solodev/aws/wiki/Configuring-SSL-for-Solodev-Enterprise">Configuring SSL</a>
 - <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Requesting-a-certificate">Requesting a certificate</a>
+- <a href="https://github.com/solodev/AWS-Launch-Pad/wiki/Requesting-a-certificate">Adding a CDN to CloudFront</a>
