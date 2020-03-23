@@ -10,9 +10,7 @@ Before starting this tutorial, developers should:
 * Secure a hosted domain name. 
 * Create a hosted zone for the domain name 
 * Request a certificate for the domain name. 
-* Request a certificate for the origin.domainname.(org/com/net/edu).
 * Create a record set (origin.domainname.(org/com/net/edu) in the hosted zone of the domain name.
-* Request a certificate for the www domainname (www.domainname.(com/org/edu/net/etc))
 * Create a record set for the url of the front end of the site in the hosted zone of the domain name. 
 
 **Note:** In the record set the value for the origin.domainname.(org/com/net/edu) points to the IP/CNAME of the solodev instance, while the value for url of the front end of the site points to the CloudFront distribution.
@@ -54,7 +52,7 @@ Before starting this tutorial, developers should:
 * Expand the **CDN Information** accordion.
 * Enter the origin domain name in the **CDN website address** textbox.
 * Select **AWS** as the **CDN Provider**. 
-* Enter the Origin ID for the **AWS CDN**.
+* Enter the CloudFront Distribution ID for the **AWS CDN**.
 * Click **Submit**. 
 
 ## Step 3 – Modifying the www DNS record set
