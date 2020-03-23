@@ -44,6 +44,13 @@ Before starting this tutorial, developers should:
 * Select the defaults for the **Custom SSL Client Support**, **Security Policy**, **Supported HTTP versions**, **Default Root Object**, **Logging**, **Bucket for Logs**, **Log Prefix**, **Cookie Logging**, **Enable IPv6**, **Comment**, and **Distribution State**. 
 * Click **Create Distribution**. 
 
+![AWS_Origin_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/origin_settings.jpg)
+![AWS_Def_cache_settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/default%20cache%20behavior%20settings.jpg)
+![AWS_Def_cache_settings_2](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/default%20cache%20behavior%20settings2.jpg)
+![AWS_Dist_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/Distribution%20Settings.jpg)
+![AWS_Dist_Settings_2](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/Distribution%20Settings2.jpg)
+
+
 ## Step 2 – Creating a vHost Alias
 * Login to the Solodev CMS system.
 * Click **Websites**.
