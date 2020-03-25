@@ -28,6 +28,63 @@ Users should request a certificate for their domain name in AWS’ certificate m
 * Click **Save**. 
 * In the **Basic Configuration** section, copy the link beside ***DNS name** into a text-editor. 
 
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl1.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl2.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl3.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl4.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl5.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl6.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl7.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl8.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl9.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl10.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl11.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl12.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl13.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl14.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl15.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl16.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl17.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl18.jpg)
+
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl19.jpg)
+
+
 **Note:** Stickiness does not need to be added to port 80 as it already enabled. Stickiness is disabled on port 443 by default. 
 
 ## Step 2 – Adding a record set to a hosted zone
