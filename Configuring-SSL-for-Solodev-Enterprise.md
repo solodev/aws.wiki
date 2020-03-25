@@ -82,7 +82,7 @@ Users should request a certificate for their domain name in AWS’ certificate m
 ![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl18.jpg)
 
 
-![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl19.jpg)
+
 
 
 **Note:** Stickiness does not need to be added to port 80 as it already enabled. Stickiness is disabled on port 443 by default. 
@@ -98,6 +98,8 @@ Users should request a certificate for their domain name in AWS’ certificate m
 * In the **Value** text box, copy the link obtained from the Basic Configuration section in the Description tab of the Load Balancer for the EC2 stack. 
 * Accept the default for the **Routing Policy**. 
 * Click **Create**. 
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl19.jpg)
 
 Note: The value of the DNS name obtained from the basic Configuration section in the Description tab of the Load Balancer page, can also be obtained from the CloudFormation template. Open CloudFormation, choose the Solodev Enterprise stack, click the Outputs column and copy the value of the AdminUrl. The description of the AdminUrl determines the url type for the record set in the hosted zone. Solodev recommends obtaining the value for the record set in the hosted zone from the CloudFormation template across all stacks when configuring SSL. 
 
