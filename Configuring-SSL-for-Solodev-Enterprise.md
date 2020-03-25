@@ -101,7 +101,27 @@ Users should request a certificate for their domain name in AWS’ certificate m
 
 ![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl19.jpg)
 
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl20.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl21.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl22.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl23.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl24.jpg)
+
 Note: The value of the DNS name obtained from the basic Configuration section in the Description tab of the Load Balancer page, can also be obtained from the CloudFormation template. Open CloudFormation, choose the Solodev Enterprise stack, click the Outputs column and copy the value of the AdminUrl. The description of the AdminUrl determines the url type for the record set in the hosted zone. Solodev recommends obtaining the value for the record set in the hosted zone from the CloudFormation template across all stacks when configuring SSL. 
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl_note_1.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl_note_2.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl_note_3.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl_note_4.jpg)
+
+![AWS_SSL_Settings](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/ssl_note_5.jpg)
 
 ## Step 3 – Configuring SSL in Solodev
 * Login to Solodev
