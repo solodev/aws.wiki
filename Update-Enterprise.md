@@ -1,0 +1,25 @@
+# Overview
+Users are able to easily update Solodev CMS Pro by logging into the AWS account associated with their instance, navigating to Opworks, updating the Chef cookbooks associated with the stack, changing the **CMSVersion** parameter to the updated version, and redeploying the Solodev application. 
+
+# Step 1 -- Navigating to Opworks and selecting your Solodev stack
+
+# Step 2 -- Update Chef cookbooks associated with the stack
+
+From the stack dashboard, click on the **Run Command** button.
+Ensure **Update Custom Cookbooks** is selected under **Instances**.
+Click on the **Update Custom Cookbooks** button.
+
+# Step 3 -- Update the "CMSVersion" parameter in the Custom JSON of your Stack Settings.
+From your stack dashboard, click on the **Stack Settings** button. 
+Click on the **Edit** Button.
+Modify the **CMSVersion** parameter in the Custom JSON so as to reference the new Solodev version number (Solodev will provide this with your notice of a pending update).
+Click on the **Save** button. 
+
+Step 4 -- Redeploy the Solodev App 
+
+From the stack dashboard, click on **Deployments** in the left navigation. 
+Click on the **Deploy an App** button.
+Ensure **Solodev (other)** is selected as the App.
+Click on the **Deploy** button.
+This will redeploy Solodev and get the CMSVersion number specified in Step 3. 
+The user will see a checkmark next to the deployment indicating that the stack successfully updated.
