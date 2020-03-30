@@ -11,16 +11,16 @@ Users are able to easily update Solodev CMS Pro by logging into the AWS account 
 
 ## Step 3 -- Update the "CMSVersion" parameter in the Custom JSON of your Stack Settings
 
-From your stack dashboard, click on the **Stack Settings** button. 
-Click on the **Edit** Button.
-Modify the **CMSVersion** parameter in the Custom JSON so as to reference the new Solodev version number (Solodev will provide this with your notice of a pending update).
-Click on the **Save** button. 
+1. From your stack dashboard, click on the **Stack Settings** button. 
+1. Click on the **Edit** Button.
+1. Modify the **CMSVersion** parameter in the Custom JSON so as to reference the new Solodev version number (Solodev will provide this with your notice of a pending update).
+1. Click on the **Save** button. 
 
 ## Step 4 -- Redeploy the Solodev App 
 
-From the stack dashboard, click on **Deployments** in the left navigation. 
-Click on the **Deploy an App** button.
-Ensure **Solodev (other)** is selected as the App.
-Click on the **Deploy** button.
-This will redeploy Solodev and get the CMSVersion number specified in Step 3. 
-The user will see a checkmark next to the deployment indicating that the stack successfully updated.
+1. From the stack dashboard, click on **Deployments** in the left navigation. 
+1. Click on the **Deploy an App** button.
+1. Ensure **Solodev (other)** is selected as the App.
+1. Click on the **Deploy** button.
+1. This will redeploy Solodev and get the CMSVersion number specified in Step 3. 
+1. The user will see a checkmark next to the deployment indicating that the stack successfully updated.
