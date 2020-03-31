@@ -22,7 +22,7 @@ Clicking on the **Launch Stack** button redirects the user to the Create Stack w
 
 Select the template used to create the stack. The solodev-enterprise-opsworks.yaml template should be pre-selected. Click Next to continue. 
 
-**Specify Details **
+**Specify Details** 
 
 Configure the stack name and the various stack parameters. For a full description of these parameters, visit the Install Parameters page.
  
@@ -30,7 +30,7 @@ Configure the stack name and the various stack parameters. For a full descriptio
 
 Configure the stack options. In most instances, the default options are recommended. Click **Next** to continue. For a full description of these options, visit the Install Options page. 
 
-**Review **
+**Review**
 
 Once the stack is configured, review the details and options. Ensure that the **“I acknowledge that AWS CloudFormation might create IAM resources with custom names”** checkbox is selected and click on the **Create** button to launch the stack.
 
