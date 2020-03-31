@@ -1,4 +1,4 @@
-## Backup Enterprise 
+## Overview 
 
 Backing up your Solodev CMS Enterprise involves connecting to the control server through an SSH client and running the backup script itself. The backup saves an image to designated S3 bucket that is created upon software installation, using IAM user credentials also created at the time of installation. Before beginning this process, users should refer to the prerequisites. 
 
