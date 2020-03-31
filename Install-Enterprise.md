@@ -20,7 +20,7 @@ Clicking on the **Launch Stack** button redirects the user to the Create Stack w
  
 **Select Template**
 
-Select the template used to create the stack. The solodev-enterprise-opsworks.yaml template should be pre-selected. Click Next to continue. 
+Select the template used to create the stack. The **solodev-enterprise-opsworks.yaml** template should be pre-selected. Click Next to continue. 
 
 **Specify Details** 
 
