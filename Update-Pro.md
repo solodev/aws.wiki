@@ -1,4 +1,4 @@
-Updating up your Solodev CMS Pro involves logging into the AWS account associated with your instance, navigating to OpsWorks, updating the Chef cookbooks associated with the stack, changing the "CMSVersion" parameter to the updated version, and then finally redeploy the Solodev app. 
+Updating Solodev CMS Pro involves logging into the AWS account associated with your instance, navigating to OpsWorks, updating the Chef cookbooks associated with the stack, changing the "CMSVersion" parameter to the updated version, and then finally redeploy the Solodev app. 
 
 <h2>Step 1 - Navigate to OpsWorks within AWS and select your Solodev stack</h2>
 
