@@ -5,8 +5,8 @@ Backing up your Solodev CMS Enterprise involves connecting to the control server
 ## Prerequisites
  
 * EC2 Key Pair. 
-* * In order to SSH into the server.
-* * This should be the same Key Pair selected when originally installing the software. 
+   * In order to SSH into the server.
+   * This should be the same Key Pair selected when originally installing the software. 
 
 ## Step 1 – Take a Backup
 
