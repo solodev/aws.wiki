@@ -68,5 +68,14 @@ Upon launching the CloudFormation stack, the user is able to monitor the install
 
 ## Step 7 View CloudFormation Stack Outputs
 
-When the stack builds successfully, the user is alerted with a green **CREATE_COMPLETE** message. Click on the primary stack and view the Outputs tab. The user will find the link associated with the Solodev backend. 
-Visit the link acquired in Step 7. Login to CMS using the username solodev and the password configured in Step 5. 
+When the stack builds successfully, the user is alerted with a green **CREATE_COMPLETE** message. Click on the primary stack and view the Outputs tab. The user will find the CNAME associated with the Solodev backend. 
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_13.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_14.jpg)
+
+## Step 8 Login to Solodev
+
+Visit the CNAME acquired in Step 7. Login to CMS using the username solodev and the password configured in Step 5. 
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_15.jpg)
