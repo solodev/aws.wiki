@@ -22,21 +22,45 @@ Clicking on the **Launch Stack** button redirects the user to the Create Stack w
 
 Select the template used to create the stack. The **solodev-enterprise-opsworks.yaml** template should be pre-selected. Click Next to continue. 
 
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_1.jpg)
+
+
+
 **Specify Details** 
 
 Configure the stack name and the various stack parameters. For a full description of these parameters, visit the Install Parameters page.
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_2.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_3.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_4.jpg)
  
 **Options** 
 
 Configure the stack options. In most instances, the default options are recommended. Click **Next** to continue. For a full description of these options, visit the Install Options page. 
 
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_6.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_7.jpg)
+
 **Review**
 
 Once the stack is configured, review the details and options. Ensure that the **“I acknowledge that AWS CloudFormation might create IAM resources with custom names”** and **"I acknowledge that AWS CloudFormation might require the following capability: CAPABILITY_AUTO_EXPAND"** checkboxes are selected and click on the **Create** button to launch the stack.
 
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_8.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_9.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_10.jpg)
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_11.jpg)
+
 ## Step 6: Monitor the CloudFormation Stack Creation Process
 
 Upon launching the CloudFormation stack, the user is able to monitor the installation logs under the Events tab. The CloudFormation template will launch several stacks related to the Solodev instance including EFS, EDS, and EC2. If any failures are encountered at this time, please visit the Common Issues page to begin troubleshooting. 
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_12.jpg)
 
 ## Step 7 View CloudFormation Stack Outputs
 
