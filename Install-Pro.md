@@ -3,7 +3,7 @@
 Solodev is a professionally managed, enterprise-class Content Management System (CMS). Before launching one of our products, you'll first need to subscribe to Solodev on the <a href="https://aws.amazon.com/marketplace/pp/B01LXZKO21?qid=1534773581495&sr=0-1&ref_=srh_res_product_title">AWS Marketplace.</a> Click the button below to get started: 
 <table>
 	<tr>
-		<td width="60%"><a href="https://aws.amazon.com/marketplace/pp/B01LXZKO21?qid=1534773581495&sr=0-1&ref_=srh_res_product_title"><img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/AWS_Marketplace_Logo.jpg" /></a></td>
+		<td width="60%"><a href="https://aws.amazon.com/marketplace/pp/B07KMFPW3X?qid=1585770810201&sr=0-6&ref_=srh_res_product_title"><img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/AWS_Marketplace_Logo.jpg" /></a></td>
 		<td><a href="https://aws.amazon.com/marketplace/pp/B01LXZKO21?qid=1534773581495&sr=0-1&ref_=srh_res_product_title"><img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/Subscribe_Large.jpg" /></a></td>
 	</tr>
 </table>
