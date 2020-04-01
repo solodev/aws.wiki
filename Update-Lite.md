@@ -3,7 +3,7 @@
 Updating Solodev CMS Lite involves logging into the AWS account associated with the Solodev instance; launching a brand new stack with the latest version; backup the current environment; and restore it to the new stack. 
 
 ## Step 1 -- Backup the current environment
-Refer to the Backup Lite page for instructions on backing up your Solodev instance. 
+Refer to the [Backup Lite](https://github.com/solodev/aws/wiki/Backup-Lite) page for instructions on backing up your Solodev instance. 
 Before performing a backup, please take note of the pre-requisites listed below: 
 
 * IAM User
