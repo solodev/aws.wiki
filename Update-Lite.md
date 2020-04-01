@@ -10,6 +10,7 @@ Before performing a backup, please take note of the pre-requisites listed below:
   * IAM User ARN
   * IAM User Access Key
   * IAM User Secret Key
+
 **Note:** Please refer to the **Create a New IAM User** on the Backup Lite page for instructions on creating a user in AWS. 
 
 	
