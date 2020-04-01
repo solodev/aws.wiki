@@ -2,6 +2,14 @@
 
 Solodev is a professionally managed, enterprise class Content Management System (CMS). Before launching Solodev Enterprise CMS, users first need to subscribe to Solodev on the AWS Marketplace. Click the button below to get started. 
 
+<table>
+	<tr>
+		<td width="60%"><a href="https://aws.amazon.com/marketplace/pp/B07KMH1HLG?qid=1585770385657&sr=0-4&ref_=srh_res_product_title"><img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/AWS_Marketplace_Logo.jpg" /></a></td>
+		<td><a href="https://aws.amazon.com/marketplace/pp/B01LXZKO21?qid=1534773581495&sr=0-1&ref_=srh_res_product_title"><img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/Subscribe_Large.jpg" /></a></td>
+	</tr>
+</table>
+**Already have a Solodev license? Call 1-800-859-7656 and we’ll activate your subscription for you.**
+
 ## Step 2: Return to the Solodev CMS Enterprise Product Page
 
 Once subscribed, return to the Solodev CMS Enterprise Edition product page.
