@@ -6,6 +6,8 @@ Updating Solodev CMS Lite involves logging into the AWS account associated with 
 Refer to the [Backup Lite](https://github.com/solodev/aws/wiki/Backup-Lite) page for instructions on backing up your Solodev instance. 
 Before performing a backup, please take note of the pre-requisites listed below: 
 
+### Prerequisites
+
 * IAM User
   * IAM User ARN.
   * IAM User Access Key.
