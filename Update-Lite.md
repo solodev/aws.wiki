@@ -17,7 +17,8 @@ Before performing a backup, please take note of the pre-requisites listed below:
 
 * S3 Bucket
   * S3 Bucket Name.
-Note: Please refer to the Create a New S3 Bucket on the Backup Like page for instructions on creating an S3 Bucket. 
+
+**Note:** Please refer to the Create a New S3 Bucket on the Backup Like page for instructions on creating an S3 Bucket. 
 
 * [EC2 Key Pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
   * In order to SSH into the server.
