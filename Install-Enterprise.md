@@ -15,15 +15,15 @@ Solodev is a professionally managed, enterprise class Content Management System 
 
 Once subscribed, return to the [Solodev CMS Enterprise Edition product page](https://github.com/solodev/aws/blob/master/pages/solodev-cms-enterprise-opsworks.md).
 
-## Step 3: Configure [VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) and [EC2 Key Pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+## Step 3: Configure VPC and EC2 Key Pair
 
-Please note that both a VPC and EC2 Key Pair must be configured within the region the user intends to launch their stack. If these items are created, please skip directly to launch. 
+Please note that both a [VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) and [EC2 Key Pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) must be configured within the region the user intends to launch their stack. If these items are created, please skip directly to launch. 
 
 ## Step 4: Launch your CloudFormation Stack
 
 Once the VPC and EC2 Key Pair are configured, users can launch their CloudFormation stack. Select the AWS region of choice on the [Solodev CMS – Enterprise Edition product page](https://github.com/solodev/aws/blob/master/pages/solodev-cms-enterprise-opsworks.md).
 
-## Step 5: Populate the CloudFromation Stack Wizard
+## Step 5: Populate the CloudFormation Stack Wizard
 
 Clicking on the **Launch Stack** button redirects the user to the Create Stack wizard.
  
