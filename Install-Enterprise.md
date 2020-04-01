@@ -40,13 +40,17 @@ Configure the stack name and the various stack parameters. For a full descriptio
 
 Configure the stack options. In most instances, the default options are recommended. Click **Next** to continue. For a full description of these options, visit the Install Options page. 
 
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_5.jpg)
+
 ![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_6.jpg)
 
-![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_7.jpg)
+
 
 **Review**
 
 Once the stack is configured, review the details and options. Ensure that the **“I acknowledge that AWS CloudFormation might create IAM resources with custom names”** and **"I acknowledge that AWS CloudFormation might require the following capability: CAPABILITY_AUTO_EXPAND"** checkboxes are selected and click on the **Create** button to launch the stack.
+
+![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_7.jpg)
 
 ![AWS_Stack](https://raw.githubusercontent.com/solodev/aws/master/pages/images/wiki/stack_wizard_ent_8.jpg)
 
