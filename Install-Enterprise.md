@@ -32,7 +32,7 @@ Configure the stack options. In most instances, the default options are recommen
 
 **Review**
 
-Once the stack is configured, review the details and options. Ensure that the **“I acknowledge that AWS CloudFormation might create IAM resources with custom names”** checkbox is selected and click on the **Create** button to launch the stack.
+Once the stack is configured, review the details and options. Ensure that the **“I acknowledge that AWS CloudFormation might create IAM resources with custom names”** and **"I acknowledge that AWS CloudFormation might require the following capability: CAPABILITY_AUTO_EXPAND"** checkboxes are selected and click on the **Create** button to launch the stack.
 
 ## Step 6: Monitor the CloudFormation Stack Creation Process
 
