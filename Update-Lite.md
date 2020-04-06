@@ -47,7 +47,9 @@ Please refer to the following sections on the Install Lite page for instructions
    1. The lines that must be updated are located at the top of the file: 
       
       `export AWS_ACCESS_KEY_ID='IAM_ACCESS_KEY'
+       
        export AWS_SECRET_ACCESS_KEY='IAM_SECRET_KEY' 
+       
        duplicity --force -v8 restore s3+http://RESTORE-BUCKET/backups /var/www/solodev/clients/solodev`
 
 
