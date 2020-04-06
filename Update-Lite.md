@@ -40,7 +40,7 @@ Please refer to the following sections on the Install Lite page for instructions
 
 1. Connect to the new stack. 
 
-**Note:** Refer to the "SSH Into an EC2 Server" on the [Common Tasks & Commands](https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands) page for instructions on connecting to the server through an SSH client
+   **Note:** Refer to the "SSH Into an EC2 Server" on the [Common Tasks & Commands](https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands) page for instructions on connecting to the server through an SSH client
 
 1. Once connected, assume admin rights by running "sudo bash".
 1. Edit the restore.sh script located in the /root folder [/root/restore.sh](refer to the "Editing Files on the Server with Vi" on the [Common Tasks & Commands](https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands) page for instructions on how to edit with a SSH client).
