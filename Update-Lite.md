@@ -54,6 +54,6 @@ Please refer to the following sections on the Install Lite page for instructions
    1. Change these values to include the bucket name, IAM Access Key, and IAM Secret Key that were provided after creating 
       the S3 Bucket that contains the backup and the IAM User.
    1. Once the changes are made, exit insert mode and save the changes. 
-   1. Run the restore command by typing the following: 
+1. Run the restore command by typing the following: 
 
-      `/root/restore.sh`
+   `/root/restore.sh`
