@@ -45,11 +45,15 @@ Please refer to the following sections on the Install Lite page for instructions
 1. Once connected, assume admin rights by running "sudo bash".
 1. Edit the restore.sh script located in the /root folder [/root/restore.sh](refer to the "Editing Files on the Server with Vi" on the [Common Tasks & Commands](https://github.com/solodev/AWS-Launch-Pad/wiki/Common-Tasks-&-Commands) page for instructions on how to edit with a SSH client).
    1. The lines that must be updated are located at the top of the file: 
+      
       `export AWS_ACCESS_KEY_ID='IAM_ACCESS_KEY'
        export AWS_SECRET_ACCESS_KEY='IAM_SECRET_KEY' 
        duplicity --force -v8 restore s3+http://RESTORE-BUCKET/backups /var/www/solodev/clients/solodev`
+
+
    1. Change these values to include the bucket name, IAM Access Key, and IAM Secret Key that were provided after creating 
       the S3 Bucket that contains the backup and the IAM User.
    1. Once the changes are made, exit insert mode and save the changes. 
    1. Run the restore command by typing the following: 
+
       `/root/restore.sh`
