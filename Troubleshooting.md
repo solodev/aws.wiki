@@ -17,3 +17,7 @@ For more granular troubleshooting, when launching a stack you can disable rollba
 If Rollbacks are disabled, you can navigate to OpsWorks in AWS and see the failed stack. From there you can view the "failure log" to see specifically where the stack creation process fails.
 
 <img src="https://raw.githubusercontent.com/solodev/AWS-Launch-Pad/master/pages/images/wiki/issues-opsworks-logs.jpg" />
+
+Common Cloud Formation Errors
+
+DELETE_FAILED: This error commonly occurs when deleting a stack. To resolve this issue, users should empty and delete the S3 Bucket associated with the stack. 
